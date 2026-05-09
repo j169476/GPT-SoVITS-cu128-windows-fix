@@ -1,0 +1,9 @@
+*.yaml
+!s1.yaml
+!s1big.yaml
+!s1big2.yaml
+!s1longer-v2.yaml
+!s1longer.yaml
+!s1mq.yaml
+!train.yaml
+!tts_infer.yaml

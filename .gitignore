@@ -1,0 +1,64 @@
+# Local runtimes and dependency overlays
+runtime/
+runtime_py39_cu118_backup/
+runtime_webdeps_current_backup_*/
+__pycache__/
+*.py[cod]
+
+# User data, generated datasets, and training artifacts
+MyVoice/
+素材/
+logs/
+output/
+TEMP/
+*.log
+cu128_*_stdout.log
+cu128_*_stderr.log
+official_webui_*.log
+
+# Fine-tuned weights and checkpoints
+GPT_weights*/
+SoVITS_weights*/
+*.ckpt
+*.pth
+*.pt
+
+# Large packaged archives and local installers
+*.7z
+*.zip
+*.rar
+*.tar
+*.tar.gz
+
+# Local secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+*token*
+*secret*
+*credential*
+
+# Gradio and web UI temporary media
+TEMP/gradio/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# Keep source-controlled documentation/license files visible
+!LICENSE
+!README.md
+!CHANGES.md
+!FORK_NOTICE.md
+!runtime_webdeps_overlay/
+!runtime_webdeps_overlay/**
+runtime_webdeps_overlay/**/__pycache__/
+runtime_webdeps_overlay/**/*.py[cod]
+runtime_webdeps_overlay/**/*.wav
+runtime_webdeps_overlay/**/*.mp3
+runtime_webdeps_overlay/**/*.m4a
+runtime_webdeps_overlay/**/*.flac
+runtime_webdeps_overlay/**/*.ogg
+runtime_webdeps_overlay/**/*.mp4
